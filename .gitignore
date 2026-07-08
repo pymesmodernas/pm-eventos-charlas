@@ -1,0 +1,57 @@
+# ============================
+# Sistema operativo
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Editores / IDEs
+# ============================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~
+
+# ============================
+# Dependencias (si en el futuro usas Composer o npm)
+# ============================
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+yarn.lock
+
+# ============================
+# Builds y assets compilados (si luego agregas Sass/Webpack)
+# ============================
+/dist/
+*.min.css.map
+*.min.js.map
+
+# ============================
+# Archivos de configuración local / credenciales
+# ============================
+.env
+*.local.php
+wp-config-local.php
+
+# ============================
+# Logs y archivos temporales
+# ============================
+*.log
+error_log
+debug.log
+
+# ============================
+# Empaquetado del plugin (evita versionar zips generados)
+# ============================
+*.zip
+
+# ============================
+# Archivos de pruebas (si más adelante agregas PHPUnit)
+# ============================
+/tests/coverage/
+.phpunit.result.cache
